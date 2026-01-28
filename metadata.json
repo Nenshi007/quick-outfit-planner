@@ -1,0 +1,7 @@
+{
+  "name": "Quick Outfit Planner",
+  "description": "An AI-powered wardrobe assistant that helps you organize your clothes and suggests the perfect outfit for any weather or occasion.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
